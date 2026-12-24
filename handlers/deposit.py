@@ -119,11 +119,11 @@ async def get_amount(update: Update, context: ContextTypes.DEFAULT_TYPE):
     network = context.user_data["network"]
 
     addresses = {
-        "BTC": "bc1qhnxdrmy2jpdmnguk8gk2f4dhdsmr9kct2c84c8",
-        "ETH": "0x8EfE5CeCA00ca07E913EbabCaF6b79e044214Dc5",
-        "USDT TRC20": "TEr5rD8xZT4P6DebZcRe5JDcpoCXPF5QLH",
-        "USDT ERC20": "0x8EfE5CeCA00ca07E913EbabCaF6b79e044214Dc5",
-        "USDC ERC20": "0x8EfE5CeCA00ca07E913EbabCaF6b79e044214Dc5",
+        "BTC": "bc1q3lle54gyry7cj5shf8kqus24m84mkxcscm47le",
+        "ETH": "0x7c4071F73B075e3511C99df58D25a06764950167",
+        "USDT TRC20": "TNCEn7ssjbKxuqZh5rBDE1WgzbEAffkxqY",
+        "USDT ERC20": "0x7c4071F73B075e3511C99df58D25a06764950167",
+        "USDC ERC20": "0x7c4071F73B075e3511C99df58D25a06764950167",
     }
 
     symbols = {
